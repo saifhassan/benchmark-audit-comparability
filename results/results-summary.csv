@@ -1,0 +1,28 @@
+metric,condition,value,ci_low,ci_high,n
+pooled defect rate,design B,0.08423741354277511,0.0587929462695483,0.1192980055694106,32.0
+"pooled defect rate, source-cluster bootstrap interval",design B,0.08423741354277511,0.03638653183020544,0.39830839026188325,32.0
+I2 percent,design B,99.47997918230901,,,32.0
+pooled defect rate,design F,0.1966397107708906,0.11113818895107287,0.32394672104165984,7.0
+"pooled defect rate, source-cluster bootstrap interval",design F,0.1966397107708906,0.11340665486636539,0.8300000000000001,7.0
+I2 percent,design F,97.76174976365319,,,7.0
+pooled defect rate,design A,0.20841947558365756,0.10584749018522785,0.3693326915984548,13.0
+"pooled defect rate, source-cluster bootstrap interval",design A,0.20841947558365756,0.10267453155150533,0.3668789930421483,13.0
+I2 percent,design A,99.53174993449669,,,13.0
+pooled defect rate,design C,0.798204166814186,0.6565690096248143,0.8911143288471786,8.0
+"pooled defect rate, source-cluster bootstrap interval",design C,0.798204166814186,0.5012144882590348,0.9345235950634971,8.0
+I2 percent,design C,94.03452679707983,,,8.0
+pooled defect rate,design D,0.22976206277222627,0.16901474796526764,0.30434660191632595,13.0
+"pooled defect rate, source-cluster bootstrap interval",design D,0.22976206277222627,0.1915595351756599,0.3692669827685221,13.0
+I2 percent,design D,95.0098245107469,,,13.0
+pooled defect rate,design E,0.4636414456469444,0.2794050379791428,0.658368465032218,3.0
+"pooled defect rate, source-cluster bootstrap interval",design E,0.4636414456469444,0.23847695390781562,0.8,3.0
+I2 percent,design E,98.01305356957086,,,3.0
+share of between-row heterogeneity explained by design,"designs A,B,C,F",0.3459640907560433,0.0,0.6304696707893104,60.0
+rows on which the two codings agree,all rows,50.0,,,76.0
+Cohen's kappa between the two codings (source-cluster bootstrap interval),all rows,0.5706214689265537,0.2810412161736041,0.9368749740905238,76.0
+leave-one-source-out range of share explained,"designs A,B,C,F",0.3459640907560433,0.0,0.4107366366687304,30.0
+independent human pairs,all,8.0,,,
+independent human pairs sharing a design,all,0.0,,,
+ratio between eligible human pairs: median (interval = range),eligible,1.4917701863354036,1.0024788568095655,5.588990206011482,6.0
+eligible human pairs on the same side of 20%,eligible,4.0,,,6.0
+benchmarks with results from more than one independent source,all,12.0,,,

@@ -1,0 +1,83 @@
+\begin{longtable}{@{}llrrrll@{}}
+\toprule
+Row & Benchmark & Examined & Defective & Rate (\%) & Design & Source \\
+\midrule
+\endhead
+R01 & MMLU & 5{,}700 & 338$^{d}$ & 5.9 & A & \cite{gema2024mmlu} \\
+R02 & BIRD Mini-Dev & 498 & 263 & 52.8 & B & \cite{jin2026textsql} \\
+R03 & Spider 2.0-Snow & 121 & 76 & 62.8 & B & \cite{jin2026textsql} \\
+R04 & Humanity's Last Exam & 2{,}500 & 1{,}143 & 45.7 & A & \cite{zhai2026hleverified} \\
+R05 & FrontierMath v1 & 350 & 147$^{d}$ & 42.0 & D & \cite{epoch2026frontiermath} \\
+R06 & CMT-Benchmark & 50 & 30 & 60.0 & A & \cite{ansari2026physics} \\
+R07 & VQA v2.0 (subset) & 600 & 352 & 58.7 & A & \cite{vendrow2025reliability} \\
+R08 & BIXBench Verified-50 & 50 & 17 & 34.0 & A & \cite{tu2026benchguard} \\
+R09 & ScienceAgentBench & 102 & 12 & 11.8 & B & \cite{tu2026benchguard} \\
+R10 & MNIST & 10{,}000 & 15 & 0.1 & B & \cite{northcutt2021pervasive} \\
+R11 & CIFAR-10 & 10{,}000 & 54 & 0.5 & B & \cite{northcutt2021pervasive} \\
+R12 & CIFAR-100 & 10{,}000 & 585 & 5.8 & B & \cite{northcutt2021pervasive} \\
+R13 & Caltech-256 & 29{,}780 & 458 & 1.5 & B & \cite{northcutt2021pervasive} \\
+R14 & ImageNet val & 50{,}000 & 2{,}916 & 5.8 & B & \cite{northcutt2021pervasive} \\
+R15 & 20news & 7{,}532 & 82 & 1.1 & B & \cite{northcutt2021pervasive} \\
+R16 & IMDB & 25{,}000 & 725 & 2.9 & B & \cite{northcutt2021pervasive} \\
+R17 & AudioSet & 20{,}371 & 275 & 1.3 & B & \cite{northcutt2021pervasive} \\
+R18 & SingleOp & 159 & 9 & 5.7 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R19 & SingleEq & 109 & 9 & 8.3 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R20 & MultiArith & 174 & 6 & 3.4 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R21 & SVAMP & 300 & 30 & 10.0 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R22 & GSM8K & 300 & 27 & 9.0 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R23 & MMLU HS Math & 270 & 2 & 0.7 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R24 & BIG-bench Logical Deduction & 200 & 0 & 0.0 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R25 & BIG-bench Object Counting & 200 & 9 & 4.5 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R26 & BIG-bench Navigate & 200 & 0 & 0.0 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R27 & TabFact & 200 & 30 & 15.0 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R28 & HotpotQA & 250 & 72 & 28.8 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R29 & SQuAD2.0 & 250 & 90 & 36.0 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R30 & DROP & 250 & 47 & 18.8 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R31 & Winograd WSC & 200 & 5 & 2.5 & B$^{*}$ & \cite{vendrow2025reliability} \\
+R32 & ELT-Bench & 81 & 67 & 82.7 & C & \cite{zanoli2026eltbench} \\
+R33 & SWE-bench Verified & 138 & 82$^{d}$ & 59.4 & C & \cite{openai2026swebenchverified} \\
+R34 & UGPhysics & 22 & 21 & 95.5 & C & \cite{ansari2026physics} \\
+R35 & HLE-Physics & 98 & 90 & 91.8 & C & \cite{ansari2026physics} \\
+R36 & tau2-Bench Retail & 112 & 11 & 9.8 & D & \cite{bhat2026toolcalling} \\
+R37 & BFCL v4 & 200 & 40 & 20.0 & D & \cite{bhat2026toolcalling} \\
+R38 & MCP-Atlas & 89 & 12 & 13.5 & D & \cite{bhat2026toolcalling} \\
+R39 & LiveMCPBench & 95 & 29 & 30.5 & D & \cite{bhat2026toolcalling} \\
+R40 & 8 cybersecurity benchmarks (pooled) & 998 & 238 & 23.8 & E & \cite{berriche2026cyber} \\
+R41 & CritPt & 56 & 21 & 37.5 & A & \cite{ansari2026physics} \\
+R42 & PHYBench & 56 & 53 & 94.6 & C & \cite{ansari2026physics} \\
+R43 & PRISM-Physics & 74 & 74 & 100.0 & C & \cite{ansari2026physics} \\
+R44 & CoNLL-2003 test & 3{,}453 & 186 & 5.4 & A & \cite{wang2019crossweigh} \\
+R45 & CoNLL-2003 test & 5{,}648 & 421 & 7.5 & B & \cite{reiss2020conll} \\
+R46 & OntoNotes 5.0 English NER test & 8{,}266 & 777$^{d}$ & 9.4 & B & \cite{berniercolborne2024ontonotes} \\
+R47 & BIRD Mini-Dev & 498 & 161 & 32.3 & D & \cite{arcwise2024bird} \\
+R48 & ImageNet val (expert review; not flagged) & 1{,}000 & 160 & 16.0 & A & \cite{northcutt2021pervasive} \\
+R49 & ImageNet val (expert review; flagged) & 934 & 386 & 41.3 & E & \cite{northcutt2021pervasive} \\
+R50 & MMLU HS Math & 100 & 1 & 1.0 & A & \cite{gema2024mmlu} \\
+R52 & NL4Opt & 289 & 76$^{d}$ & 26.3 & D & \cite{xiao2025optsurvey} \\
+R53 & IndustryOR & 100 & 54$^{d}$ & 54.0 & D & \cite{xiao2025optsurvey} \\
+R54 & EasyLP & 652 & 53$^{d}$ & 8.1 & D & \cite{xiao2025optsurvey} \\
+R55 & ComplexLP & 211 & 50$^{d}$ & 23.7 & D & \cite{xiao2025optsurvey} \\
+R56 & ReSocratic & 605 & 97$^{d}$ & 16.0 & D & \cite{xiao2025optsurvey} \\
+R57 & NLP4LP & 269 & 58$^{d}$ & 21.6 & D & \cite{xiao2025optsurvey} \\
+R58 & ComplexOR & 37 & 9$^{d}$ & 24.3 & D & \cite{xiao2025optsurvey} \\
+R59 & SWE-Bench Pro (public) & 731 & 249 & 34.1 & B & \cite{openai2026swebenchpro} \\
+R61 & SWE-Bench Pro (public) & 100 & 83 & 83.0 & F & \cite{gabor2026swebenchpro} \\
+R62 & Humanity's Last Exam & 48 & 22 & 45.8 & B & \cite{epoch2026hle} \\
+R63 & BFCL v4 & 50 & 24 & 48.0 & A & \cite{epoch2026bfcl} \\
+R64 & OSWorld 2.1 & 50 & 36 & 72.0 & B & \cite{epoch2026osworld} \\
+R65 & Terminal-Bench 4.0.0 & 66 & 30 & 45.5 & B & \cite{epoch2026terminalbench} \\
+R66 & CritPt v1 & 71 & 31 & 43.7 & B & \cite{anthropic2026systemcard} \\
+R67 & Humanity's Last Exam & 500 & 137 & 27.4 & F & \cite{wang2026aba} \\
+R68 & SWE-bench Verified & 500 & 21 & 4.2 & F & \cite{wang2026aba} \\
+R69 & SWE-Bench Pro (public) & 731 & 85 & 11.6 & F & \cite{wang2026aba} \\
+R70 & OSWorld-Verified & 369 & 60 & 16.3 & F & \cite{wang2026aba} \\
+R71 & Terminal-Bench 2 & 89 & 5 & 5.6 & F & \cite{wang2026aba} \\
+R72 & GSM8K (first 100) & 100 & 30$^{d}$ & 30.0 & A & \cite{truong2025fantastic} \\
+R73 & TACRED test (challenging) & 1{,}923 & 960 & 49.9 & C & \cite{alt2020tacred} \\
+R74 & TACRED test (control) & 427 & 38 & 8.9 & A & \cite{alt2020tacred} \\
+R75 & MedQA (USMLE) test & 1{,}273 & 94$^{d}$ & 7.4 & A & \cite{saab2024medgemini} \\
+R76 & MedQA (USMLE) test & 63 & 26 & 41.3 & C & \cite{liu2026medqa} \\
+R77 & MedCalc-Bench test & 1{,}047 & 279 & 26.6 & F & \cite{ye2025medcalc} \\
+R78 & MedCalc-Bench test (physician recomputation) & 50 & 40 & 80.0 & E & \cite{ye2025medcalc} \\
+\bottomrule
+\end{longtable}

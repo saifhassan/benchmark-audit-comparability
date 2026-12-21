@@ -1,0 +1,11 @@
+{
+  "input": "data/audits.csv",
+  "rows": 76,
+  "sources": 30,
+  "bootstrap_resamples": 2000,
+  "seed": 20261113,
+  "ordering_B_A_C_holds_in_every_sensitivity_run": true,
+  "ordering_B_A_C_holds_in_every_leave_one_source_out_run": true,
+  "numpy": "2.5.3",
+  "pandas": "3.0.5"
+}

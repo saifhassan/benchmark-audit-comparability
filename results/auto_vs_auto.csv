@@ -1,0 +1,2 @@
+benchmark,row1,row2,src1,src2,design1,design2,rate1,rate2,n1,k1,n2,k2,ratio,same_design,concordant_20,involves_automated,eligible,exclusion
+SWE-Bench Pro (public),R61,R69,SRC-0135,SRC-0114,F,F,0.83,0.11627906976744186,100,83,731,85,7.138,True,False,True,True,

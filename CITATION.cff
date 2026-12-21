@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the paper."
+title: "Benchmark Audits Are Not Comparable: How Audit Design Shapes the Reported Defect Rate"
+type: dataset
+authors:
+  - family-names: Hassan
+    given-names: Saif
+    affiliation: "Sukkur IBA University, Pakistan"
+  - family-names: Arslan
+    given-names: Muhammad
+    affiliation: "National Bank of Pakistan, Pakistan"
+  - family-names: Khan
+    given-names: Akif Quddus
+    affiliation: "Norwegian University of Science and Technology (NTNU), Norway"
+  - family-names: Fahad
+    given-names: Muhammad
+    affiliation: "Independent Researcher, Norway"
+date-released: "2026-12-21"
+preferred-citation:
+  type: unpublished
+  title: "Benchmark Audits Are Not Comparable: How Audit Design Shapes the Reported Defect Rate"
+  authors:
+    - family-names: Hassan
+      given-names: Saif
+    - family-names: Arslan
+      given-names: Muhammad
+    - family-names: Khan
+      given-names: Akif Quddus
+    - family-names: Fahad
+      given-names: Muhammad
+  year: 2026

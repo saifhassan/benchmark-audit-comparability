@@ -1,0 +1,5 @@
+contrast,row_high,row_low,rate_high,rate_low,ratio
+"ImageNet val: flagged vs not flagged, expert review",R49,R48,0.4132762312633833,0.16,2.5829764453961457
+ImageNet val: expert review of non-flagged vs flag-then-check,R48,R14,0.16,0.05832,2.7434842249657065
+TACRED test: challenging vs control,R73,R74,0.49921996879875197,0.08899297423887588,5.609655965185976
+MedCalc-Bench: physician check of flagged vs automated flag rate,R78,R77,0.8,0.2664756446991404,3.0021505376344084

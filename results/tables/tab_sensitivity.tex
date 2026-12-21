@@ -1,0 +1,17 @@
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Run & B & F & A & C & Explained \\
+\midrule
+all rows & 8.4 & 19.7 & 20.8 & 79.8 & 35\% \\
+without derived counts & 8.3 & 19.7 & 25.0 & 84.6 & 41\% \\
+optimisation rows coded B (as in v3) & 10.2 & 19.7 & 20.8 & 79.8 & 32\% \\
+first coding, before the second pass (v3) & 8.6 & 13.4 & 28.9 & 79.8 & 41\% \\
+second (blind) coding for every row & 9.5 & 19.7 & 20.8 & 23.8 & 34\% \\
+CritPt revision coded D & 7.9 & 19.7 & 20.8 & 79.8 & 35\% \\
+LLM-written random-sample audit coded A (as in v3) & 8.4 & 13.4 & 24.5 & 79.8 & 35\% \\
+without stratum-only and convenience rows & 8.4 & 19.7 & 22.1 & 79.8 & 34\% \\
+two LLM-assisted sample audits coded A (as in v1) & 7.1 & 19.7 & 24.9 & 79.8 & 36\% \\
+leave-one-source-out: min & 7.1 & 13.4 & 17.2 & 58.9 & 0\% \\
+leave-one-source-out: max & 15.2 & 56.8 & 26.9 & 85.4 & 41\% \\
+\bottomrule
+\end{tabular}

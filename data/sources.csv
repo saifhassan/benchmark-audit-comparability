@@ -1,0 +1,31 @@
+source_id,citation_key,rows,title,doi_or_arxiv,url,published_version
+SRC-0101,gema2024mmlu,2,Are We Done with MMLU?,arXiv:2406.04127,https://arxiv.org/abs/2406.04127,https://aclanthology.org/2025.naacl-long.262/
+SRC-0102,jin2026textsql,2,Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards,arXiv:2601.08778,https://arxiv.org/abs/2601.08778,https://www.vldb.org/pvldb/vol19/p931-jin.pdf
+SRC-0103,zhai2026hleverified,1,HLE-Verified: A Systematic Verification and Structured Revision of Humanity's Last Exam,arXiv:2602.13964,https://arxiv.org/abs/2602.13964,
+SRC-0104,epoch2026frontiermath,1,FrontierMath Tiers 1-3 (v2): benchmark page and changelog,,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2,
+SRC-0105,ansari2026physics,6,How Good Are Frontier Models at Physics? Expert Re-Grading Reveals Broken Evaluations and Near-Saturation of Leading Benchmarks,arXiv:2609.13009,https://arxiv.org/abs/2609.13009,
+SRC-0106,vendrow2025reliability,15,Do Large Language Model Benchmarks Test Reliability?,arXiv:2502.03461,https://arxiv.org/abs/2502.03461,
+SRC-0107,tu2026benchguard,2,Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks,arXiv:2604.24955,https://arxiv.org/abs/2604.24955,
+SRC-0108,northcutt2021pervasive,10,Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks,arXiv:2103.14749,https://arxiv.org/abs/2103.14749,
+SRC-0109,zanoli2026eltbench,1,ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities,arXiv:2603.29399,https://arxiv.org/abs/2603.29399,
+SRC-0110,openai2026swebenchverified,1,Why SWE-bench Verified no longer measures frontier coding capabilities,,https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/,
+SRC-0111,bhat2026toolcalling,4,Benchmarking the Benchmarks: A Validity Audit of Tool-Calling Evaluation,arXiv:2607.02577,https://arxiv.org/abs/2607.02577,
+SRC-0112,berriche2026cyber,1,Benchmark Scores Are Pipeline-Dependent: A Reliability Audit of Cybersecurity LLM Benchmarks,arXiv:2609.08765,https://arxiv.org/abs/2609.08765,
+SRC-0113,truong2025fantastic,1,Fantastic Bugs and Where to Find Them in AI Benchmarks,arXiv:2511.16842,https://arxiv.org/abs/2511.16842,https://papers.neurips.cc/paper_files/paper/2025/hash/5b44b99d012922011f0be1031a98c4f9-Abstract-Datasets_and_Benchmarks_Track.html
+SRC-0114,wang2026aba,5,Automated Benchmark Auditing for AI Agents and Large Language Models,arXiv:2605.26079,https://arxiv.org/abs/2605.26079,
+SRC-0117,epoch2026hle,1,Benchmark review: Humanity's Last Exam,,https://epoch.ai/benchmarks/hle/review,
+SRC-0119,openai2026swebenchpro,1,Separating signal from noise in coding evaluations,,https://www.openai.com/index/separating-signal-from-noise-coding-evaluations,
+SRC-0121,epoch2026bfcl,1,Benchmark review: BFCL v4,,https://epoch.ai/benchmarks/berkeley-function-calling-leaderboard/review,
+SRC-0123,epoch2026osworld,1,Benchmark review: OSWorld 2.1,,https://epoch.ai/benchmarks/osworld-2-1/review,
+SRC-0124,epoch2026terminalbench,1,Benchmark review: Terminal-Bench 4.0.0,,https://epoch.ai/benchmarks/terminal-bench-4/review,
+SRC-0125,reiss2020conll,1,Identifying Incorrect Labels in the CoNLL-2003 Corpus,doi:10.18653/v1/2020.conll-1.16,https://aclanthology.org/2020.conll-1.16/,
+SRC-0126,wang2019crossweigh,1,CrossWeigh: Training Named Entity Tagger from Imperfect Annotations,arXiv:1909.01441,https://arxiv.org/abs/1909.01441,https://aclanthology.org/D19-1519/
+SRC-0127,berniercolborne2024ontonotes,1,Annotation Errors and NER: A Study with OntoNotes 5.0,arXiv:2406.19172,https://arxiv.org/abs/2406.19172,
+SRC-0128,xiao2025optsurvey,7,A Survey of Optimization Modeling Meets LLMs: Progress and Future Directions,arXiv:2508.10047,https://arxiv.org/abs/2508.10047,https://www.ijcai.org/proceedings/2025/1192
+SRC-0129,saab2024medgemini,1,Capabilities of Gemini Models in Medicine,arXiv:2404.18416,https://arxiv.org/abs/2404.18416,
+SRC-0130,liu2026medqa,1,Benchmark Integrity and Reasoning-Trace Errors in Medical Question Answering With Large Language Models: Mixed Methods Study With Sparse Autoencoders,doi:10.2196/90061,https://www.jmir.org/2026/1/e90061,
+SRC-0131,ye2025medcalc,2,Scalably Enhancing the Clinical Validity of a Task Benchmark with Physician Oversight,arXiv:2512.19691,https://arxiv.org/abs/2512.19691,
+SRC-0132,alt2020tacred,2,TACRED Revisited: A Thorough Evaluation of the TACRED Relation Extraction Task,arXiv:2004.14855,https://arxiv.org/abs/2004.14855,
+SRC-0134,arcwise2024bird,1,"BIRD minidev - corrections (Arcwise, 2024)",,https://docs.google.com/spreadsheets/d/1IGm9Otruey60ujUnl8AOkepY3qgWHdFJHnX7hQGUeCw,
+SRC-0135,gabor2026swebenchpro,1,"SWE-Bench Pro is even worse (J. Gabor, 2026)",,https://jonathanpgabor.substack.com/p/swe-bench-pro-is-even-worse,
+SRC-0136,anthropic2026systemcard,1,"System card: Claude Fable 5.1 & Claude Mythos 5.1 (Anthropic, 2026); CritPt revision",,,
